@@ -58,7 +58,7 @@ class CarritoClass:
                     }
                 
 
-            except Exception as e:
+            except Exception as e: 
                 return {
                         "success": False,
                         "message": f"❌ Error al agregar producto: {e}"
